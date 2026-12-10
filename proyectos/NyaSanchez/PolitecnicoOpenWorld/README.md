@@ -1,58 +1,60 @@
-# Politécnico Open World: Gallery and Collectibles
+# Politécnico Open World: galería y coleccionables
 
-**Student:** Sanchez Valadez Zyanya Maxi.  
-**Submission account:** [NyaSanchez](https://github.com/NyaSanchez).  
-**Course:** Native Mobile Application Development, semester 2027-1.  
-**Documentation date:** December 9, 2026.
+**Estudiante:** Sanchez Valadez Zyanya Maxi.  
+**Cuenta de entrega:** [NyaSanchez](https://github.com/NyaSanchez).  
+**Asignatura:** Desarrollo de Aplicaciones Móviles Nativas, semestre 2027-1.  
+**Corte documental:** 10 de diciembre de 2026.
 
-## Purpose and scope of my contribution
+## Español
 
-Politécnico Open World (POW) is a collaborative project by Gabriel Hurtado Avilés and its community. I contributed a way to browse the game's existing artwork: first an independent multimedia gallery, then a unified Collectibles gallery with fighters, maps, search and a zoomable image viewer.
+### Propósito y alcance de la aportación
 
-My work covered the catalog, interface, navigation, image loading, tests and documentation. The existing characters, maps, illustrations, combat, open world and other resources retain their original authorship and credits. I link the original source from this submission instead of duplicating the POW repository.
+Politécnico Open World (POW) es un proyecto colaborativo de Gabriel Hurtado Avilés y su comunidad. En esta entrega documento mis aportaciones para consultar el arte existente del juego: una galería multimedia inicial y su evolución hacia una galería de coleccionables con peleadores, mapas, búsqueda y visor ampliable.
 
-## Source and submitted revision
+Mi contribución se centra en el catálogo, la interfaz, la navegación, la carga de imágenes, las pruebas y la documentación. Los personajes, mapas, ilustraciones, combate, mundo abierto y demás recursos previos mantienen sus autores y créditos. Esta carpeta no duplica el repositorio de POW.
 
-| Item | Reference |
+### Origen y revisión entregada
+
+| Dato | Referencia |
 | --- | --- |
-| Main repository | [Politécnico Open World](https://github.com/gabrielhuav/PolitecnicoOpenWorld) |
-| Team fork | [POW-Equipo-AAZ](https://github.com/GoldPanter21/POW-Equipo-AAZ) |
-| Reference revision for my final contribution | [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc), the merge of PR #184; [source tree](https://github.com/gabrielhuav/PolitecnicoOpenWorld/tree/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc) |
-| Configuration at that revision | `versionName = 1.0.0.24`; `versionCode` reads `APP_VERSION_CODE` or defaults to 12 when the variable is undefined |
-| Configuration source | [app/build.gradle.kts](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/app/build.gradle.kts) |
-| Project to open in Android Studio | The `PolitecnicoOpenWorld/` subfolder of the original repository |
+| Repositorio principal | [Politécnico Open World](https://github.com/gabrielhuav/PolitecnicoOpenWorld) |
+| Fork utilizado por el equipo | [POW-Equipo-AAZ](https://github.com/GoldPanter21/POW-Equipo-AAZ) |
+| Revisión de referencia de la aportación final | [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc), integración del PR #184 |
+| Configuración de esa revisión | `versionName = 1.0.0.24`; `versionCode` toma `APP_VERSION_CODE` o usa 12 si la variable no está definida |
+| Código de la configuración | [app/build.gradle.kts](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/app/build.gradle.kts) |
+| Proyecto que abre Android Studio | Subcarpeta `PolitecnicoOpenWorld/` del repositorio de origen |
 
-I use the revision where my contribution was merged as the reference for this portfolio. It is not a claim about the latest state of POW. I will identify the actual source revision or version used in my final video.
+Tomo como referencia la revisión en la que se integró mi aportación, sin presentarla como el estado más reciente de POW. Registraré expresamente el código o versión que utilice en mi video final.
 
-## Features I implemented
+### Implementaciones realizadas
 
-| Contribution | Work I completed | Evidence and merge |
+| Entrega | Mi aportación | Evidencia e integración |
 | --- | --- | --- |
-| Initial multimedia gallery | I added a Multimedia entry to the Android menu, with Characters, Maps and Designs categories and two local images per category. I included names, descriptions, Spanish and English text, return navigation, category preservation after activity recreation, background image loading, downsampling and a fallback message for missing resources. I also added catalog and image-loading tests. | [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171), merged October 8, 2026; [`e59dc62`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/e59dc62153f37895f69eb091678676561a10df8c). Initial implementation: [385e966](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/385e966dbc0e4ea3f9397914d8452bd62c74e25c). |
-| Unified Collectibles gallery | I replaced the Multimedia entry with Collectibles, organized into Fighters and Maps. I added search, an original-image viewer, zoom up to 12×, bounded panning, zoom in/out and fit controls, and frame navigation. The final documented catalog contains 23 fighters, 101 map entries and 276 image paths. I preserved existing progress and unlocks and implemented the shared interface with KMP and bilingual text. | [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184), merged November 6, 2026; [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc). Initial implementation: [3487626](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/3487626614b56a58f21ba59923165c85b0fba201). |
+| Galería multimedia inicial | Agregué el acceso Multimedia desde el menú de Android, con las categorías Personajes, Mapas y Diseños y dos imágenes locales por categoría. Incluí nombres, descripciones, textos bilingües, regreso al menú y conservación de la categoría al recrear la actividad. Implementé carga fuera del hilo principal, reducción de resolución, un mensaje ante recursos ausentes y pruebas del catálogo y de carga de imágenes. | [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171), fusionado el 8 de octubre de 2026; [`e59dc62`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/e59dc62153f37895f69eb091678676561a10df8c). Implementación inicial: [385e966](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/385e966dbc0e4ea3f9397914d8452bd62c74e25c). |
+| Unificación con Coleccionables | Sustituí la entrada Multimedia por Coleccionables con dos secciones: Peleadores y Mapas. Agregué búsqueda, visor de imágenes originales, zoom de hasta 12×, desplazamiento limitado, controles de ampliar/reducir/ajustar y navegación por fotogramas. El catálogo final documentado tiene 23 peleadores y 101 entradas de mapas, con 276 rutas de imagen. Conservé el progreso y los desbloqueos e implementé la interfaz compartida con KMP y textos bilingües. | [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184), fusionado el 6 de noviembre de 2026; [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc). Implementación inicial: [3487626](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/3487626614b56a58f21ba59923165c85b0fba201). |
 
-In PR #184, I evolved and replaced the independent gallery from PR #171. The final demonstration therefore starts from **Collectibles**, rather than a separate Multimedia entry.
+En el PR #184 amplié y sustituí la galería independiente que había implementado en el PR #171. Por ello, el recorrido de la versión final comienza en **Coleccionables** y ya no debe buscar una entrada separada «Multimedia».
 
-## Academic documentation and project tracking
+### Documentación académica y seguimiento
 
-| Work I completed | Evidence |
+| Trabajo que realicé | Evidencia |
 | --- | --- |
-| I documented the development environment and baseline walkthrough, then updated the record with corrections and evidence links. | Commits [e0eb713](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/e0eb7132d6d403f254cae0be234d292634555127), [c12bf8e](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/c12bf8e6dce1bef0092a09d373751d17d62d5c78) and [54453e3](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/54453e338fdc5cd4733642646cdda1c7a234ff13), covering `docs/entorno-base.md`. |
-| I prepared the gallery QA plan and test record. | [e446896](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/e44689626dac45dbadbd17f919269bcab2335593): acceptance criteria, risks, cases, results and available evidence. The record retains pending checks. |
-| I added the academic presentation and my evidence for the first submission. | [06a78a4](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/06a78a4786f65d7ca1af9161709a36c8cabcb28e) and [a8a869e](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/a8a869ee27e8d47960e8a1dd97c4a01106f6557d), in the team fork. |
-| I integrated updates from the main repository during gallery development. | [2804c70](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/2804c70938c3c910ac99f8a5617d8f3adf059a0c): merge of `upstream/main`; this was integration work, not a new feature. |
-| I updated the technical documentation alongside the gallery changes. | [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184/files) updates the README and the architecture, other features, conventions and KMP migration documents under `README for IAS`. |
+| Documenté el entorno y el recorrido base, y después incorporé correcciones y enlaces de evidencia | Commits [e0eb713](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/e0eb7132d6d403f254cae0be234d292634555127), [c12bf8e](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/c12bf8e6dce1bef0092a09d373751d17d62d5c78) y [54453e3](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/54453e338fdc5cd4733642646cdda1c7a234ff13) sobre `docs/entorno-base.md`. |
+| Preparé el plan y registro de QA de la galería | [e446896](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/e44689626dac45dbadbd17f919269bcab2335593): criterios de aceptación, riesgos, casos, resultados y evidencia disponible. El documento conserva comprobaciones pendientes. |
+| Agregué la presentación académica y mi evidencia de la primera entrega | [06a78a4](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/06a78a4786f65d7ca1af9161709a36c8cabcb28e) y [a8a869e](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/a8a869ee27e8d47960e8a1dd97c4a01106f6557d), en el fork del equipo. |
+| Integré las actualizaciones del repositorio principal | [2804c70](https://github.com/GoldPanter21/POW-Equipo-AAZ/commit/2804c70938c3c910ac99f8a5617d8f3adf059a0c): incorporación de `upstream/main` durante el trabajo de la galería; no constituye una función nueva. |
+| Actualicé la documentación técnica | El [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184/files) actualiza el README y los documentos de arquitectura, otras funciones, convenciones y migración KMP dentro de `README for IAS`. |
 
-My initial gallery work is linked to [issue #2 in the team fork](https://github.com/GoldPanter21/POW-Equipo-AAZ/issues/2). **Angel Orozco**, **Angel Tellez** and **Gabriel Hurtado Avilés** reviewed PRs #171 and #184, as recorded in their published reviews.
+La galería inicial se relaciona con el [issue #2 del fork del equipo](https://github.com/GoldPanter21/POW-Equipo-AAZ/issues/2). Los PR #171 y #184 fueron revisados por **Angel Orozco**, **Angel Tellez** y **Gabriel Hurtado Avilés**, según los registros de revisión publicados en cada PR.
 
-## My reviews of other pull requests
+### Revisiones de otros pull requests
 
-The [search for PRs I reviewed](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pulls?q=is%3Apr+reviewed-by%3ANyaSanchez) identifies **26 PRs** as of the documentation date. I list them as review contributions. I do not claim authorship of these implementations or physical-device testing of every feature they contain.
+La [consulta de los PR que revisé](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pulls?q=is%3Apr+reviewed-by%3ANyaSanchez) identifica **26 PR** al corte documental. Los registro como participación en revisión. No me atribuyo la implementación de esos cambios ni una prueba física de todas sus funciones.
 
 <details>
-<summary>View the 26 PRs in which I participated as a reviewer</summary>
+<summary>Consultar los 26 PR en cuya revisión participé</summary>
 
-| PR | Reviewed change, using its original title |
+| PR | Cambio revisado, según su título |
 | --- | --- |
 | [#143](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/143) | feat: integrate La Planchada, ESM and multiplayer input validation |
 | [#144](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/144) | refactor(sf): split StreetFighterCpuAi.kt into four files by domain |
@@ -83,90 +85,131 @@ The [search for PRs I reviewed](https://github.com/gabrielhuav/PolitecnicoOpenWo
 
 </details>
 
-## Technology and platforms
+### Tecnología y plataformas
 
-| Item | Implementation or evidence |
+| Elemento | Implementación o evidencia |
 | --- | --- |
-| Initial gallery, PR #171 | Android, Kotlin and Jetpack Compose |
-| Unified gallery, PR #184 | Kotlin Multiplatform and Compose Multiplatform; catalog, screen and viewer in `shared`, with platform-specific image loaders |
-| Tools in the submitted revision | Kotlin 2.3.21; Compose Multiplatform 1.11.1; AGP 9.3.0; Gradle 9.5.0 |
-| Declared Android support | Minimum API 24; compileSdk and targetSdk 36 |
-| Historical test device | Xiaomi 22021211RG, Android 14 / API 34, documented in the initial gallery QA; PR #184 also records manual testing on Xiaomi |
-| iOS | PR #184 reports compilation of `shared` for iOS Simulator Arm64. I do not claim a personal gallery UI test on an iPhone or iOS simulator in this portfolio. |
+| Galería inicial, PR #171 | Android, Kotlin y Jetpack Compose |
+| Galería unificada, PR #184 | Kotlin Multiplatform y Compose Multiplatform; catálogo, pantalla y visor en `shared`, con cargadores de imágenes por plataforma |
+| Herramientas de la revisión entregada | Kotlin 2.3.21; Compose Multiplatform 1.11.1; AGP 9.3.0; Gradle 9.5.0 |
+| Android declarado | API mínima 24; compileSdk y targetSdk 36 |
+| Dispositivo histórico | Xiaomi 22021211RG, Android 14 / API 34, documentado en el QA de la galería inicial; el PR #184 registra prueba manual en Xiaomi |
+| iOS | El PR #184 informa compilación de `shared` para iOS Simulator Arm64. En esta ficha no presento una prueba personal de la galería en un iPhone o simulador iOS. |
 
-## Build and run instructions
+### Cómo compilar y ejecutar
 
-To reproduce the source revision associated with my final contribution:
+1. Obtener el repositorio de origen en una carpeta independiente y seleccionar la revisión `6bae56746c9585d266b29dc4fbf5ba8869cc0dcc`.
+2. Abrir en Android Studio la subcarpeta `PolitecnicoOpenWorld/`, donde están `settings.gradle.kts`, `app/` y `shared/`.
+3. Utilizar JDK 21, Android SDK Platform 36 y Gradle 9.5.0. La [guía de configuración del proyecto](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/README%20for%20IAS/SETUP_PC_NUEVA.md) explica los archivos locales requeridos.
+4. Permitir que Android Studio cree `local.properties`. Para una compilación local sin clave real de Maps, el ejemplo no secreto de `secrets.properties` es `MAPS_API_KEY=DEFAULT_API_KEY`; no dejar el valor vacío.
+5. `google-services.json` es opcional para compilar sin Firebase. El recorrido de la galería utiliza recursos locales y no necesita credenciales de publicación.
+6. Sincronizar, elegir el módulo `app` y ejecutar en Android API 24 o superior. En el menú principal abrir **Coleccionables**.
 
-1. Obtain the original repository in a separate folder and select revision `6bae56746c9585d266b29dc4fbf5ba8869cc0dcc`.
-2. Open the `PolitecnicoOpenWorld/` subfolder in Android Studio. It contains `settings.gradle.kts`, `app/` and `shared/`.
-3. Use JDK 21, Android SDK Platform 36 and Gradle 9.5.0. The [project setup guide](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/README%20for%20IAS/SETUP_PC_NUEVA.md) explains the required local files.
-4. Allow Android Studio to create `local.properties`. For a local build without a real Maps key, the non-secret example in `secrets.properties` is `MAPS_API_KEY=DEFAULT_API_KEY`; do not leave the value empty.
-5. `google-services.json` is optional when building without Firebase. The gallery uses local resources and does not require publishing credentials.
-6. Sync the project, select `app` and run it on Android API 24 or later. Open **Collectibles** from the main menu.
-
-From the `PolitecnicoOpenWorld/` subfolder, with Gradle 9.5.0 installed and available in `PATH`:
+Desde la subcarpeta `PolitecnicoOpenWorld/`, con Gradle 9.5.0 instalado y disponible en `PATH`:
 
 ```powershell
 gradle :app:assembleDebug :app:testDebugUnitTest :shared:testAndroidHostTest
 ```
 
-The referenced revision does not track `gradle/wrapper/gradle-wrapper.jar`. I therefore include the installed-Gradle command used in CI. After configuring the wrapper according to the original setup guide, the same tasks can be run with `gradlew.bat`. Local configuration files and generated binaries are excluded from this submission. I did not run a new build while preparing this portfolio.
+La revisión citada no versiona `gradle/wrapper/gradle-wrapper.jar`. Por ese motivo se incluye el comando con Gradle instalado, como en CI. Si se configura el wrapper siguiendo la guía de origen, puede utilizarse `gradlew.bat` para esas mismas tareas. Los archivos de configuración local y los binarios generados permanecen fuera de esta entrega.
 
-**Verification route:** Menu → Collectibles → Fighters → search and open an image → zoom, pan and fit → close → Maps → open an image → return to the menu. For fighters with individual frames, also check previous/next navigation. Change the language in the project settings to check the alternate language. With the Spanish interface, the relevant labels are **Coleccionables**, **Peleadores** and **Mapas**.
+**Recorrido de comprobación:** Menú → Coleccionables → Peleadores → buscar y abrir una imagen → ampliar, desplazar y ajustar → cerrar → Mapas → abrir una imagen → volver al menú. En peleadores con fotogramas individuales se comprueba también anterior/siguiente. El idioma alternativo se verifica desde los ajustes del proyecto.
 
-## Testing, CI and limitations
+### Pruebas, CI y límites
 
-| Evidence | Result or limitation |
+| Evidencia | Resultado o límite |
 | --- | --- |
-| [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) and [QA record](https://github.com/GoldPanter21/POW-Equipo-AAZ/blob/e44689626dac45dbadbd17f919269bcab2335593/docs/docs/pruebas.md) | They contain evidence of the initial gallery and navigation. The historical description retains pending traceability and test fields; I do not treat these checks as passed merely because the PR was merged. |
-| [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) | The PR reports a generated debug APK, 492 passing Kotlin/JVM tests (153 in `app` and 339 in `shared`), compilation of the shared module for iOS Simulator Arm64, and tests for the catalog, zoom, pan bounds and image sampling. It also reports passing Detekt and three Leaflet provider tests. These are the PR's recorded results, not new runs for this portfolio. |
-| [PR Quality Gate](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216772) | The inspected run concluded with `success` on `d0e285e5029bb1eb7c0c47f8546edee84940ff22`, the final head revision of PR #184 before merge. |
-| [SF Fighter Assets](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216826) | The inspected run concluded with `success` on the same PR #184 commit. |
-| November screenshots | The November 5 screenshots show an earlier build: the menu displays `1.0.0.21`, and Fighters displays 22 results. They do not independently verify the final 23-fighter catalog merged on November 6. |
-| Final recording | I still need to add it and identify the actual version, device, date and observed behavior. |
+| [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) y [registro QA](https://github.com/GoldPanter21/POW-Equipo-AAZ/blob/e44689626dac45dbadbd17f919269bcab2335593/docs/docs/pruebas.md) | Contienen evidencia de la galería inicial y navegación. La descripción histórica conserva campos pendientes de trazabilidad y pruebas; no se consideran aprobados por el hecho de que el PR esté fusionado. |
+| [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) | Declara APK debug generado, 492 pruebas Kotlin/JVM aprobadas (153 de `app` y 339 de `shared`), compilación del módulo compartido para iOS Simulator Arm64, pruebas de catálogo, zoom, límites de desplazamiento y muestreo de imágenes; Detekt y tres pruebas de proveedores Leaflet aprobadas. Son resultados del PR, no ejecuciones nuevas de este portafolio. |
+| [PR Quality Gate](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216772) | Ejecución consultada con conclusión `success` sobre `d0e285e5029bb1eb7c0c47f8546edee84940ff22`, revisión final del PR #184 antes de integrarlo. |
+| [SF Fighter Assets](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216826) | Ejecución consultada con conclusión `success` sobre el mismo commit del PR #184. |
+| Evidencia visual de noviembre | Las capturas del 5 de noviembre pertenecen a una compilación previa: el menú muestra `1.0.0.21` y Peleadores muestra 22 resultados. No acreditan por sí solas el catálogo final de 23 peleadores de la integración del 6 de noviembre. |
+| Nueva grabación final | Pendiente; debe identificar versión, dispositivo, fecha y comportamiento realmente observado. |
 
-My gallery reuses existing resources. It does not add audio/video playback, file uploads or downloads, or changes to combat rules. The recorded iOS compilation does not establish a UI test on that platform.
+La galería reutiliza recursos ya presentes. Esta aportación no incorpora reproducción de audio/video, subida o descarga de archivos, ni cambios a las reglas del combate. La compilación para iOS no sustituye una prueba de interfaz en ese sistema.
 
-## Credits, license and documentation
+### Créditos, licencia y documentación
 
-- **My contribution — Sanchez Valadez Zyanya Maxi:** I completed the implementations, documentation and reviews described in this portfolio.
-- **Gabriel Hurtado Avilés and the POW community:** original project, maintenance and existing resources.
-- **Orozco Aguilar Angel Isai** and **Tellez Giron Angel Ricardo:** academic collaboration and recorded reviews; their own implementations retain their authorship in the team history.
-- The original repository includes the [MIT license, copyright 2026 Gabriel Hurtado](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/LICENSE). The images are existing game resources and retain the credits and applicable terms from the original project. I did not create that artwork.
-- [Original README for IAS](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/README%20for%20IAS/00_INDEX.md) and [submission context and AI assistance](docs/README-for-IAS.md).
+- **Mi aportación — Sanchez Valadez Zyanya Maxi:** realicé las implementaciones, la documentación y las revisiones detalladas en esta ficha.
+- **Gabriel Hurtado Avilés y la comunidad de POW:** proyecto de origen, mantenimiento y recursos previos.
+- **Orozco Aguilar Angel Isai** y **Tellez Giron Angel Ricardo:** colaboración académica y revisiones registradas; sus propias implementaciones permanecen atribuidas en el historial del equipo.
+- El repositorio de origen incluye [licencia MIT, copyright 2026 Gabriel Hurtado](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/LICENSE). Las imágenes mostradas son recursos preexistentes del juego y mantienen los créditos y condiciones aplicables en origen; no las presento como arte creado por mí.
+- [README for IAS original](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/README%20for%20IAS/00_INDEX.md) y [contexto de esta entrega y uso de IA](docs/README-for-IAS.md).
 
-I document the assistance used to prepare this portfolio in the context file. I still need to complete the statement about any AI assistance used during the original implementations.
 
-## Evidence
+## English
 
-### Final submission video
+### Purpose and source
 
-**Status: I still need to add the recording.**
+Politécnico Open World is a collaborative project by Gabriel Hurtado Avilés and its community. I contributed an interface for browsing existing game artwork, first as an independent gallery and then as a unified Collectibles gallery. I keep the original source in its repository and link my work from this portfolio.
 
-| Field | Information I still need to add |
+My final contribution reference is [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/tree/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc), the merge of PR #184. It declares version **1.0.0.24**, with `versionCode` taken from `APP_VERSION_CODE` or defaulting to 12. This is the historical integration revision, not a claim about the latest POW build. I will identify the actual version used in my final video.
+
+### My contributions and team credits
+
+In **PR #171**, I added the Android Multimedia gallery with Characters, Maps and Designs, two local images per category, bilingual names and descriptions, navigation and category preservation. I implemented background loading, downsampling, missing-resource handling and tests.
+
+In **PR #184**, I unified the gallery with Collectibles into Fighters and Maps. I added search, an original-image viewer, zoom up to 12×, bounded panning, fit controls and frame navigation. The final documented catalog has 23 fighters, 101 map entries and 276 image paths. I preserved existing progress and unlocks and used KMP for the shared catalog, screen and viewer. Collectibles replaces the separate Multimedia entry.
+
+I also prepared environment and QA records, academic presentation evidence and technical documentation in the team fork, and integrated upstream updates. The tables above link these commits and my participation in **26 other PR reviews**. Review participation does not imply authorship or physical-device testing of every feature.
+
+I credit **Gabriel Hurtado Avilés and the POW community** for the original project and artwork. **Angel Orozco**, **Angel Tellez** and Gabriel reviewed my two PRs. The original repository includes the **MIT license, copyright 2026 Gabriel Hurtado**. Existing images retain their original credits and terms; I did not create that artwork.
+
+### Technology, build and run
+
+The first gallery uses Android, Kotlin and Jetpack Compose. The unified gallery uses Kotlin Multiplatform and Compose Multiplatform, with platform-specific image loaders. The referenced revision uses Kotlin 2.3.21, Compose Multiplatform 1.11.1, AGP 9.3.0 and Gradle 9.5.0. It declares minimum Android API 24 and compileSdk/targetSdk 36.
+
+To reproduce the contribution, obtain the original repository, select the linked commit and open its nested `PolitecnicoOpenWorld/` folder in Android Studio. Use **JDK 21, SDK 36 and Gradle 9.5.0**. Allow Android Studio to create `local.properties`. For a local build without a real Maps key, use `MAPS_API_KEY=DEFAULT_API_KEY` in `secrets.properties`; do not leave it empty. `google-services.json` is optional when building without Firebase. The gallery uses local assets and requires no publishing credentials. Follow the linked source setup guide, sync and run `app` on Android API 24+.
+
+From that nested folder, with Gradle 9.5.0 installed and available in `PATH`:
+
+```powershell
+gradle :app:assembleDebug :app:testDebugUnitTest :shared:testAndroidHostTest
+```
+
+The referenced revision does not track `gradle-wrapper.jar`, so I provide the installed-Gradle command used in CI. A configured wrapper can run the same tasks. I did not rebuild the app for this portfolio. To check the feature, open Collectibles, switch between Fighters and Maps, search, open an image, zoom, pan, fit and close the viewer. Check previous/next on items with individual frames and change the language in settings.
+
+### Testing, limitations and documentation
+
+My historical Android evidence uses a **Xiaomi 22021211RG with Android 14 / API 34**. The initial gallery QA retains pending fields; a merged PR does not establish that every test passed. PR #184 reports a debug APK, **492 passing Kotlin/JVM tests** (153 app and 339 shared), shared-module compilation for iOS Simulator Arm64, passing Detekt and three Leaflet provider tests. The linked **PR Quality Gate** and **SF Fighter Assets** CI runs concluded with `success` on `d0e285e5029bb1eb7c0c47f8546edee84940ff22`.
+
+I distinguish these recorded results from a new test. I do not claim a personal iPhone UI test. The November 5 screenshots show version **1.0.0.21** and **22 fighters**, before the final catalog of 23. My final recording remains pending. This contribution does not add audio/video playback, file uploads/downloads or combat-rule changes.
+
+I link the original **README for IAS** and my submission context above. I used ChatGPT/Codex to help prepare this portfolio and still need to complete the statement about any assistance used during the original implementations.
+
+## Evidencias / Evidence
+
+### Video de la entrega final
+
+**Estado / Status: pendiente de incorporar / recording still to be added.**
+
+| Campo | Información por incorporar |
 | --- | --- |
-| Video link | **[TO COMPLETE: link to my Collectibles and image-viewer demonstration, accessible to the professor.]** |
-| Date and device | **[TO COMPLETE: actual recording date, phone model, Android version and screen orientation.]** |
-| Version and installation source | **[TO COMPLETE: visible version and the commit I used if building from source; specify Android Studio or Google Play.]** |
-| Observed result | **[TO COMPLETE: actions I checked, results and any limitations or defects I observed.]** |
+| Enlace al video | **[COMPLETAR: enlace accesible al profesor al recorrido de Coleccionables y su visor.]** |
+| Fecha y dispositivo | **[COMPLETAR: fecha real, modelo del teléfono, versión de Android y orientación utilizada.]** |
+| Versión y origen | **[COMPLETAR: versión visible y commit utilizado si se compila desde código; indicar si se usó Android Studio o Google Play.]** |
+| Resultado observado | **[COMPLETAR: acciones comprobadas, resultado y limitaciones o defectos observados.]** |
 
-**Planned demonstration:** I will show the version in the menu, open Collectibles, switch between Fighters and Maps, search for an item and open its image. I will demonstrate zoom, panning and fit controls, show previous/next navigation when the item has individual frames, close the viewer and return to the menu. I will explain how my work evolved from PR #171 to #184 and credit the artwork to the original project. This script does not establish results until I perform the walkthrough.
+**Recorrido previsto:** mostraré la versión del menú, abriré Coleccionables, alternaré Peleadores y Mapas, buscaré un elemento y abriré su imagen. Utilizaré zoom, arrastre y ajuste; mostraré anterior/siguiente cuando el elemento tenga fotogramas individuales; cerraré el visor y regresaré al menú. Explicaré cómo evolucionó mi trabajo del PR #171 al #184 y reconoceré que el arte pertenece al proyecto original. Este guion no acredita resultados hasta que ejecute el recorrido.
 
-### Historical evidence from PR #184
+**Planned demonstration:** I will show the menu version, Collectibles, both sections, search, the image viewer, zoom, pan, fit and frame navigation when available. I will explain my contributions and credit the original artwork. I still need to add the video link, actual date, device, version, installation source and observed results in the fields above.
 
-I include full screenshots from **November 5, 2026**. They come from the original files associated with the PR and show a build from before its final merge.
+### Evidencia histórica del PR #184
 
-<img src="docs/img/pow-menu-2026-11-05.png" width="300" alt="POW menu with Collectibles and version 1.0.0.21 visible">
+Incluyo capturas completas del **5 de noviembre de 2026**. Proceden de los archivos originales asociados al PR; muestran una versión anterior a su integración final.
 
-**P-01. Menu integration.** The menu includes Collectibles without a separate Multimedia entry. The visible version is 1.0.0.21. Original file: `Screenshot_20261105_185102.png`.
+<img src="docs/img/pow-menu-2026-11-05.png" width="300" alt="Menú de POW con Coleccionables y versión visible 1.0.0.21">
 
-<img src="docs/img/pow-peleadores-2026-11-05.png" width="300" alt="Collectibles with Fighters and Maps tabs, a search field and 22 results">
+**P-01. Integración en el menú.** La entrada Coleccionables aparece en el menú; no aparece una entrada independiente Multimedia. La versión visible es 1.0.0.21. Original: `Screenshot_20261105_185102.png`.
 
-**P-02. Catalog and search.** The screenshot shows both sections, the search field and fighter cards. The counter displays 22 results in this earlier build, rather than the 23 documented after the final merge. Original file: `Screenshot_20261105_184901.png`.
+<img src="docs/img/pow-peleadores-2026-11-05.png" width="300" alt="Coleccionables: pestañas Peleadores y Mapas, buscador y 22 resultados">
 
-<img src="docs/img/pow-visor-2026-11-05.png" width="300" alt="Yoalli Ehécatl image viewer with a sprite sheet and zoom out, fit, zoom in and close controls">
+**P-02. Catálogo y búsqueda.** Se observan las dos secciones, el buscador y tarjetas de peleadores. El contador muestra 22 resultados de esta compilación previa, no los 23 documentados tras la integración final. Original: `Screenshot_20261105_184901.png`.
 
-**P-03. Image viewer.** The screenshot shows the sprite sheet and viewer controls. It does not independently demonstrate the maximum zoom level or touch behavior. Original file: `Screenshot_20261105_184954.png`.
+<img src="docs/img/pow-visor-2026-11-05.png" width="300" alt="Visor de Yoalli Ehécatl con hoja de sprites y controles Reducir, Ajustar, Ampliar y Cerrar">
 
-[PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) retains the [historical gallery video](https://github.com/user-attachments/assets/09310923-58ac-4e26-aab9-d14e18ced7da) and screenshots. [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) retains videos and images of my first gallery. This evidence complements the final recording while preserving the distinction between versions.
+**P-03. Visor de imágenes.** Se observa la hoja de sprites y los controles del visor. La captura no demuestra por sí sola el límite máximo del zoom ni su comportamiento táctil. Original: `Screenshot_20261105_184954.png`.
+
+El [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) conserva el [video histórico de la galería](https://github.com/user-attachments/assets/09310923-58ac-4e26-aab9-d14e18ced7da) y las capturas. El [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) conserva los videos e imágenes de la primera galería. Estas evidencias complementan la nueva grabación, sin sustituir su identificación de versión.
+
+**English evidence notes:** These full screenshots are from November 5, 2026. P-01 shows Collectibles in the menu and version 1.0.0.21. P-02 shows both catalog sections, search and 22 results from an earlier build. P-03 shows the sprite sheet and viewer controls, without independently demonstrating maximum zoom or touch behavior. The linked historical videos complement the final recording and retain their original version context.
