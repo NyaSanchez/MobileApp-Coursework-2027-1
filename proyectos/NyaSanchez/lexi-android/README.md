@@ -112,7 +112,7 @@ Incluyo estos comandos como instrucciones reproducibles; no los ejecuté nuevame
 | [Validación técnica de la auditoría](https://github.com/NyaSanchez/lexi-android/blob/62a895a32a8d1fd2c8c4da78b7161b645dbbc4a7/docs/evidencia/auditoria-5/validacion-automatica.md) | Sobre `55407ef`: 70 pruebas unitarias aprobadas, APK de desarrollo y APK instrumentado compilados; Lint con 2 errores y 10 advertencias. Las pruebas instrumentadas se compilaron, pero no se ejecutaron. |
 | [Informe de auditoría](https://github.com/NyaSanchez/lexi-android/blob/62a895a32a8d1fd2c8c4da78b7161b645dbbc4a7/docs/auditoria-vocabulario-accesibilidad.md) | Reporté estos fallos de TalkBack: el foco llega a controles detrás del tutorial y la fila se selecciona como un conjunto, sin permitir editar cada casilla. Las pruebas manuales satisfactorias se limitan al dispositivo y recorridos descritos. |
 | CI de los PR personales | Al consultar los commits finales de #10, #15 y #19 el 9 de diciembre de 2026 se encontraron cero check runs. Las pruebas locales no se presentan como CI aprobado. [Acciones del repositorio](https://github.com/NyaSanchez/lexi-android/actions). |
-| Nueva demostración final | Pendiente de grabar y de vincular con su versión o commit. No se atribuyen los resultados históricos a una nueva ejecución. |
+| Nueva demostración final | Incorporé dos videos, enlazados en Evidencias. Queda por completar la identificación de la versión o commit. No se atribuyen los resultados históricos a una nueva ejecución. |
 
 ### Aportación del equipo y créditos
 
@@ -164,26 +164,26 @@ Instrumented tests require a development device and use `.\gradlew.bat :app:conn
 
 I performed the reported manual checks on a Xiaomi 22021211RG with Android 14 / API 34. The November 16 audit used TalkBack 17.1 and Android build `UKQ1.231207.002`. Its 70 passing unit tests, two Lint errors and ten warnings apply to audited revision `55407ef`. Instrumentation compiled but was not executed. The recorded TalkBack findings include focus reaching controls behind the tutorial and the whole row being selected without individual cell editing.
 
-The December 9 inspection found no CI check runs for my three PR heads. I distinguish local tests, historical results and the final video I still need to record. I do not claim an iOS, web or desktop implementation. The linked QA matrix, audit and team guide preserve the evidence and limitations.
+The December 9 inspection found no CI check runs for my three PR heads. I distinguish local tests, historical results and the two final demonstration videos linked below. I do not claim an iOS, web or desktop implementation. The linked QA matrix, audit and team guide preserve the evidence and limitations.
 
 I used ChatGPT/Codex to support incremental implementation, test preparation and documentation. I performed the reported manual checks and handled my GitHub operations. I describe this workflow in the linked **README for IAS**.
 
 ## Evidencias / Evidence
 
-### Video de la entrega final
+### Videos de la entrega final / Final demonstration videos
 
-**Estado / Status: pendiente de incorporar / recording still to be added.**
+**Estado / Status: dos videos incorporados / two recordings included.**
 
 | Campo | Información por incorporar |
 | --- | --- |
-| Enlace al video | **[COMPLETAR: enlace accesible al profesor a la grabación final de Lexi.]** |
+| Enlaces a los videos / Video links | [Lexi: video 1 / demonstration 1](docs/videos/lexi-demo_1.mp4) · [Lexi: video 2 / demonstration 2](docs/videos/lexi-demo_2.mp4) |
 | Fecha y dispositivo | **[COMPLETAR: fecha real, modelo y versión de Android de la grabación.]** |
 | Versión y origen | **[COMPLETAR: versionName/versionCode visibles y, si es una compilación de desarrollo, commit utilizado; indicar Android Studio o Google Play.]** |
 | Resultado observado | **[COMPLETAR: recorridos realizados y cualquier incidencia observada.]** |
 
 **Recorrido previsto:** abriré Lexi, elegiré un modo y enviaré una respuesta de longitud incorrecta para comprobar que no consume intento. Escribiré y editaré letras en las casillas, comprobaré las pistas, completaré una palabra y abriré los ejemplos y Progreso. Mostraré el otro modo y reabriré la app para comprobar los datos guardados. En mi narración distinguiré mis aportaciones de las funciones añadidas por mis compañeros. Este recorrido es un plan, no un resultado de prueba.
 
-**Planned demonstration:** I will show invalid-length handling, direct cell input and editing, letter feedback, a completed word, examples, Progress, both modes and saved data after reopening. I will identify my own contributions and the features added by my teammates. I still need to add the video link, actual date, device, version, installation source and observed results in the fields above.
+**Planned demonstration:** I will show invalid-length handling, direct cell input and editing, letter feedback, a completed word, examples, Progress, both modes and saved data after reopening. I will identify my own contributions and the features added by my teammates. The video links are included above. I still need to add the actual date, device, version, installation source and observed results in the remaining fields.
 
 ### Capturas y videos históricos
 

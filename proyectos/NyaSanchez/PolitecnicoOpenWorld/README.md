@@ -124,7 +124,7 @@ La revisión citada no versiona `gradle/wrapper/gradle-wrapper.jar`. Por ese mot
 | [PR Quality Gate](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216772) | Ejecución consultada con conclusión `success` sobre `d0e285e5029bb1eb7c0c47f8546edee84940ff22`, revisión final del PR #184 antes de integrarlo. |
 | [SF Fighter Assets](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216826) | Ejecución consultada con conclusión `success` sobre el mismo commit del PR #184. |
 | Evidencia visual de noviembre | Las capturas del 5 de noviembre pertenecen a una compilación previa: el menú muestra `1.0.0.21` y Peleadores muestra 22 resultados. No acreditan por sí solas el catálogo final de 23 peleadores de la integración del 6 de noviembre. |
-| Nueva grabación final | Pendiente; debe identificar versión, dispositivo, fecha y comportamiento realmente observado. |
+| Nueva grabación final | Incorporé el video, enlazado en Evidencias. Queda por completar la identificación de versión, dispositivo, fecha y comportamiento realmente observado. |
 
 La galería reutiliza recursos ya presentes. Esta aportación no incorpora reproducción de audio/video, subida o descarga de archivos, ni cambios a las reglas del combate. La compilación para iOS no sustituye una prueba de interfaz en ese sistema.
 
@@ -173,7 +173,7 @@ The referenced revision does not track `gradle-wrapper.jar`, so I provide the in
 
 My historical Android evidence uses a **Xiaomi 22021211RG with Android 14 / API 34**. The initial gallery QA retains pending fields; a merged PR does not establish that every test passed. PR #184 reports a debug APK, **492 passing Kotlin/JVM tests** (153 app and 339 shared), shared-module compilation for iOS Simulator Arm64, passing Detekt and three Leaflet provider tests. The linked **PR Quality Gate** and **SF Fighter Assets** CI runs concluded with `success` on `d0e285e5029bb1eb7c0c47f8546edee84940ff22`.
 
-I distinguish these recorded results from a new test. I do not claim a personal iPhone UI test. The November 5 screenshots show version **1.0.0.21** and **22 fighters**, before the final catalog of 23. My final recording remains pending. This contribution does not add audio/video playback, file uploads/downloads or combat-rule changes.
+I distinguish these recorded results from a new test. I do not claim a personal iPhone UI test. The November 5 screenshots show version **1.0.0.21** and **22 fighters**, before the final catalog of 23. My final recording is linked in the Evidence section below. This contribution does not add audio/video playback, file uploads/downloads or combat-rule changes.
 
 I link the original **README for IAS** and my submission context above. I used ChatGPT/Codex to help prepare this portfolio and still need to complete the statement about any assistance used during the original implementations.
 
@@ -181,18 +181,18 @@ I link the original **README for IAS** and my submission context above. I used C
 
 ### Video de la entrega final
 
-**Estado / Status: pendiente de incorporar / recording still to be added.**
+**Estado / Status: video incorporado / recording included.**
 
 | Campo | Información por incorporar |
 | --- | --- |
-| Enlace al video | **[COMPLETAR: enlace accesible al profesor al recorrido de Coleccionables y su visor.]** |
+| Enlace al video / Video link | [POW: demostración de Coleccionables / Collectibles demonstration](docs/videos/pow-coleccionables-demo.mp4) |
 | Fecha y dispositivo | **[COMPLETAR: fecha real, modelo del teléfono, versión de Android y orientación utilizada.]** |
 | Versión y origen | **[COMPLETAR: versión visible y commit utilizado si se compila desde código; indicar si se usó Android Studio o Google Play.]** |
 | Resultado observado | **[COMPLETAR: acciones comprobadas, resultado y limitaciones o defectos observados.]** |
 
 **Recorrido previsto:** mostraré la versión del menú, abriré Coleccionables, alternaré Peleadores y Mapas, buscaré un elemento y abriré su imagen. Utilizaré zoom, arrastre y ajuste; mostraré anterior/siguiente cuando el elemento tenga fotogramas individuales; cerraré el visor y regresaré al menú. Explicaré cómo evolucionó mi trabajo del PR #171 al #184 y reconoceré que el arte pertenece al proyecto original. Este guion no acredita resultados hasta que ejecute el recorrido.
 
-**Planned demonstration:** I will show the menu version, Collectibles, both sections, search, the image viewer, zoom, pan, fit and frame navigation when available. I will explain my contributions and credit the original artwork. I still need to add the video link, actual date, device, version, installation source and observed results in the fields above.
+**Planned demonstration:** I will show the menu version, Collectibles, both sections, search, the image viewer, zoom, pan, fit and frame navigation when available. I will explain my contributions and credit the original artwork. The video link is included above. I still need to add the actual date, device, version, installation source and observed results in the remaining fields.
 
 ### Evidencia histórica del PR #184
 
