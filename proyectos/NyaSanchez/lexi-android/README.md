@@ -112,7 +112,7 @@ Incluyo estos comandos como instrucciones reproducibles; no los ejecuté nuevame
 | [Validación técnica de la auditoría](https://github.com/NyaSanchez/lexi-android/blob/62a895a32a8d1fd2c8c4da78b7161b645dbbc4a7/docs/evidencia/auditoria-5/validacion-automatica.md) | Sobre `55407ef`: 70 pruebas unitarias aprobadas, APK de desarrollo y APK instrumentado compilados; Lint con 2 errores y 10 advertencias. Las pruebas instrumentadas se compilaron, pero no se ejecutaron. |
 | [Informe de auditoría](https://github.com/NyaSanchez/lexi-android/blob/62a895a32a8d1fd2c8c4da78b7161b645dbbc4a7/docs/auditoria-vocabulario-accesibilidad.md) | Reporté estos fallos de TalkBack: el foco llega a controles detrás del tutorial y la fila se selecciona como un conjunto, sin permitir editar cada casilla. Las pruebas manuales satisfactorias se limitan al dispositivo y recorridos descritos. |
 | CI de los PR personales | Al consultar los commits finales de #10, #15 y #19 el 9 de diciembre de 2026 se encontraron cero check runs. Las pruebas locales no se presentan como CI aprobado. [Acciones del repositorio](https://github.com/NyaSanchez/lexi-android/actions). |
-| Nueva demostración final | Incorporé dos videos, enlazados en Evidencias. Queda por completar la identificación de la versión o commit. No se atribuyen los resultados históricos a una nueva ejecución. |
+| Nueva demostración final | Incorporé dos videos del 10 de diciembre de 2026: HOUSE en 4 intentos y PEZ en 1, resultados guardados y consulta de Repaso y Progreso. La versión instalada y el origen de instalación no se muestran; el alcance está documentado en Evidencias. |
 
 ### Aportación del equipo y créditos
 
@@ -172,18 +172,28 @@ I used ChatGPT/Codex to support incremental implementation, test preparation and
 
 ### Videos de la entrega final / Final demonstration videos
 
-**Estado / Status: dos videos incorporados / two recordings included.**
+**Estado / Status: dos grabaciones incorporadas, con resultados observados documentados / two recordings included, with documented observed results.**
 
-| Campo | Información por incorporar |
+| Campo | Información documentada |
 | --- | --- |
 | Enlaces a los videos / Video links | [Lexi: video 1 / demonstration 1](docs/videos/lexi-demo_1.mp4) · [Lexi: video 2 / demonstration 2](docs/videos/lexi-demo_2.mp4) |
-| Fecha y dispositivo | **[COMPLETAR: fecha real, modelo y versión de Android de la grabación.]** |
-| Versión y origen | **[COMPLETAR: versionName/versionCode visibles y, si es una compilación de desarrollo, commit utilizado; indicar Android Studio o Google Play.]** |
-| Resultado observado | **[COMPLETAR: recorridos realizados y cualquier incidencia observada.]** |
+| Fecha de ejecución | **10 de diciembre de 2026.** En el historial del segundo video aparecen HOUSE a las **6:18 p. m.** y PEZ a las **6:23 p. m.**, con esa fecha. Esos registros corresponden a las partidas mostradas en los dos videos. |
+| Dispositivo y formato | Grabé ambos videos en mi **Xiaomi 22021211RG con Android 14 / API 34**, en orientación vertical. Los archivos tienen una resolución de **576 × 1280 px** y duran **55.84 s** y **30.08 s**, respectivamente. El dispositivo y Android fueron confirmados por mí; la resolución y duración proceden de los archivos. |
+| Versión y origen | Las grabaciones no muestran `versionName`, `versionCode`, commit ni el origen de instalación. Por ello, esos datos **no son verificables en los videos**. El código de referencia de esta ficha declara **0.2.1 (3)**, pero no atribuyo automáticamente esa versión a la instalación grabada ni afirmo que proceda de Google Play o Android Studio. |
+| Resultado observado | Completé **HOUSE en 4 intentos** y **PEZ en 1 intento**. En ambas partidas se muestra «Resultado guardado», la traducción y los ejemplos bilingües. Después consulté Repaso y Progreso; este último muestra **14 partidas terminadas, 13 aciertos, 1 sin acierto y 12 palabras distintas acertadas**. |
 
-**Recorrido previsto:** abriré Lexi, elegiré un modo y enviaré una respuesta de longitud incorrecta para comprobar que no consume intento. Escribiré y editaré letras en las casillas, comprobaré las pistas, completaré una palabra y abriré los ejemplos y Progreso. Mostraré el otro modo y reabriré la app para comprobar los datos guardados. En mi narración distinguiré mis aportaciones de las funciones añadidas por mis compañeros. Este recorrido es un plan, no un resultado de prueba.
+**Recorridos registrados:**
 
-**Planned demonstration:** I will show invalid-length handling, direct cell input and editing, letter feedback, a completed word, examples, Progress, both modes and saved data after reopening. I will identify my own contributions and the features added by my teammates. The video links are included above. I still need to add the actual date, device, version, installation source and observed results in the remaining fields.
+- **Video 1:** tras cerrar el tutorial, consulté Inicio y Progreso. Seleccioné «Definición en español» y el nivel Básico. Escribí directamente en las casillas y envié **HAUSE**, **HOYSA** y **HOUES** antes de acertar **HOUSE**. Se observan pistas verdes para posición correcta, rojas para letras sin coincidencia y amarillas para letras presentes en otra posición. El resultado indica cuatro intentos y muestra «This is my house.» / «Esta es mi casa.». Regresé a Inicio y seleccioné «English definition».
+- **Video 2:** con «English definition», respondí **PEZ** a la definición de un animal acuático y acerté en el primer intento. El resultado muestra «El pez nada en el lago.» / «The fish swims in the lake.». Abrí Repaso, donde aparece una palabra pendiente, y consulté Progreso. El historial incluye las partidas de PEZ y HOUSE del 10 de diciembre y partidas anteriores del 16 de noviembre. También se muestra la pantalla del equipo y el regreso a Inicio.
+
+**Alcance de la evidencia:** los videos acreditan los recorridos y resultados descritos. No muestran una instalación o actualización, el envío de una respuesta de longitud incorrecta, el agotamiento de seis intentos, el giro del teléfono ni el cierre y reapertura de la app. La presencia de partidas anteriores en el historial no sustituye una prueba de reinicio o actualización. Las pruebas históricas enlazadas en esta ficha mantienen su propio alcance.
+
+**Recorded demonstrations:** I recorded both videos on my **Xiaomi 22021211RG, Android 14 / API 34**, in portrait orientation. The files are **576 × 1280 px**, lasting **55.84 s** and **30.08 s**. The second video's history dates the demonstrated HOUSE and PEZ results to **December 10, 2026, at 6:18 p.m. and 6:23 p.m.** I confirmed the device; the duration and resolution come from the files.
+
+In the first video, I closed the tutorial, checked Home and Progress, selected the Spanish-definition mode, and submitted **HAUSE**, **HOYSA**, **HOUES** and finally **HOUSE**. The board displays green, red and yellow feedback, and the result shows a win in **four attempts**, a saved result and bilingual examples. In the second video, I selected the English-definition mode and solved **PEZ in one attempt**, then opened Review and Progress. The counters show **14 completed games, 13 wins, 1 loss and 12 distinct words**, and both demonstrated games appear in the history. I also opened the team screen and returned Home.
+
+The recordings do not display the installed app's version, versionCode, commit or installation source. The referenced source declares **0.2.1 (3)**, but this does not identify the recorded build. The clips do not establish installation/update behavior, invalid-length handling, six-attempt loss, rotation or persistence after closing and reopening the app.
 
 ### Capturas y videos históricos
 

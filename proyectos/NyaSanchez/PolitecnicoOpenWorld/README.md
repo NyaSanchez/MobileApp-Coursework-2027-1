@@ -24,7 +24,7 @@ Mi contribución se centra en el catálogo, la interfaz, la navegación, la carg
 | Código de la configuración | [app/build.gradle.kts](https://github.com/gabrielhuav/PolitecnicoOpenWorld/blob/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc/PolitecnicoOpenWorld/app/build.gradle.kts) |
 | Proyecto que abre Android Studio | Subcarpeta `PolitecnicoOpenWorld/` del repositorio de origen |
 
-Tomo como referencia la revisión en la que se integró mi aportación, sin presentarla como el estado más reciente de POW. Registraré expresamente el código o versión que utilice en mi video final.
+Tomo como referencia la revisión en la que se integró mi aportación, sin presentarla como el estado más reciente de POW. El video que incluyo muestra la versión anterior **1.0.0.21**; distingo sus resultados y fecha en el apartado de Evidencias.
 
 ### Implementaciones realizadas
 
@@ -124,7 +124,7 @@ La revisión citada no versiona `gradle/wrapper/gradle-wrapper.jar`. Por ese mot
 | [PR Quality Gate](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216772) | Ejecución consultada con conclusión `success` sobre `d0e285e5029bb1eb7c0c47f8546edee84940ff22`, revisión final del PR #184 antes de integrarlo. |
 | [SF Fighter Assets](https://github.com/gabrielhuav/PolitecnicoOpenWorld/actions/runs/42313216826) | Ejecución consultada con conclusión `success` sobre el mismo commit del PR #184. |
 | Evidencia visual de noviembre | Las capturas del 5 de noviembre pertenecen a una compilación previa: el menú muestra `1.0.0.21` y Peleadores muestra 22 resultados. No acreditan por sí solas el catálogo final de 23 peleadores de la integración del 6 de noviembre. |
-| Nueva grabación final | Incorporé el video, enlazado en Evidencias. Queda por completar la identificación de versión, dispositivo, fecha y comportamiento realmente observado. |
+| Video de la entrega | Incorporé la grabación de **1.0.0.21** del 5 de noviembre de 2026, según los metadatos del archivo: Coleccionables, 22 peleadores, 95 mapas y uso de los visores. El dispositivo, los resultados y las limitaciones están documentados en Evidencias. |
 
 La galería reutiliza recursos ya presentes. Esta aportación no incorpora reproducción de audio/video, subida o descarga de archivos, ni cambios a las reglas del combate. La compilación para iOS no sustituye una prueba de interfaz en ese sistema.
 
@@ -143,7 +143,7 @@ La galería reutiliza recursos ya presentes. Esta aportación no incorpora repro
 
 Politécnico Open World is a collaborative project by Gabriel Hurtado Avilés and its community. I contributed an interface for browsing existing game artwork, first as an independent gallery and then as a unified Collectibles gallery. I keep the original source in its repository and link my work from this portfolio.
 
-My final contribution reference is [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/tree/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc), the merge of PR #184. It declares version **1.0.0.24**, with `versionCode` taken from `APP_VERSION_CODE` or defaulting to 12. This is the historical integration revision, not a claim about the latest POW build. I will identify the actual version used in my final video.
+My final contribution reference is [`6bae567`](https://github.com/gabrielhuav/PolitecnicoOpenWorld/tree/6bae56746c9585d266b29dc4fbf5ba8869cc0dcc), the merge of PR #184. It declares version **1.0.0.24**, with `versionCode` taken from `APP_VERSION_CODE` or defaulting to 12. This is the historical integration revision, not a claim about the latest POW build. The submitted recording shows the earlier version **1.0.0.21**, identified separately in the Evidence section.
 
 ### My contributions and team credits
 
@@ -173,26 +173,33 @@ The referenced revision does not track `gradle-wrapper.jar`, so I provide the in
 
 My historical Android evidence uses a **Xiaomi 22021211RG with Android 14 / API 34**. The initial gallery QA retains pending fields; a merged PR does not establish that every test passed. PR #184 reports a debug APK, **492 passing Kotlin/JVM tests** (153 app and 339 shared), shared-module compilation for iOS Simulator Arm64, passing Detekt and three Leaflet provider tests. The linked **PR Quality Gate** and **SF Fighter Assets** CI runs concluded with `success` on `d0e285e5029bb1eb7c0c47f8546edee84940ff22`.
 
-I distinguish these recorded results from a new test. I do not claim a personal iPhone UI test. The November 5 screenshots show version **1.0.0.21** and **22 fighters**, before the final catalog of 23. My final recording is linked in the Evidence section below. This contribution does not add audio/video playback, file uploads/downloads or combat-rule changes.
+I distinguish these recorded results from a new test. I do not claim a personal iPhone UI test. The November 5 screenshots show version **1.0.0.21** and **22 fighters**, before the final catalog of 23. My submitted recording also shows version **1.0.0.21**, 22 fighters and 95 maps; its November 5 creation metadata and observed behavior are documented in the Evidence section below. This contribution does not add audio/video playback, file uploads/downloads or combat-rule changes.
 
 I link the original **README for IAS** and my submission context above. I used ChatGPT/Codex to help prepare this portfolio and still need to complete the statement about any assistance used during the original implementations.
 
 ## Evidencias / Evidence
 
-### Video de la entrega final
+### Video de la entrega final / Submission video
 
-**Estado / Status: video incorporado / recording included.**
+**Estado / Status: grabación histórica incorporada, con versión y recorrido identificados / historical recording included, with identified version and walkthrough.**
 
-| Campo | Información por incorporar |
+| Campo | Información documentada |
 | --- | --- |
 | Enlace al video / Video link | [POW: demostración de Coleccionables / Collectibles demonstration](docs/videos/pow-coleccionables-demo.mp4) |
-| Fecha y dispositivo | **[COMPLETAR: fecha real, modelo del teléfono, versión de Android y orientación utilizada.]** |
-| Versión y origen | **[COMPLETAR: versión visible y commit utilizado si se compila desde código; indicar si se usó Android Studio o Google Play.]** |
-| Resultado observado | **[COMPLETAR: acciones comprobadas, resultado y limitaciones o defectos observados.]** |
+| Fecha del archivo | El metadato `creation_time` es **2026-11-06T00:48:17.000000Z**, equivalente al **5 de noviembre de 2026, 18:48:17, hora de Ciudad de México**. La grabación muestra las 6:47–6:48 en la barra de estado. Identifico la fecha por los metadatos del archivo; no la presento como una grabación nueva de diciembre. |
+| Dispositivo y formato | Grabé el video en mi **Xiaomi 22021211RG con Android 14 / API 34**, en orientación vertical. El archivo tiene **1080 × 2400 px** y una duración de **19.03 s**. Confirmé el modelo y Android; además, el archivo incluye `com.android.version = 14`. |
+| Versión y origen | El menú muestra **PRE-ALPHA · v1.0.0.21**. El video no muestra `versionCode`, commit ni el origen de instalación; estos datos **no son verificables en la grabación**. La indicación «Modo local (sin sesión)» describe el modo del juego y no identifica si se instaló desde Google Play o Android Studio. |
+| Resultado observado | Abrí Coleccionables, consulté **22 peleadores**, abrí **Alexis Syntaxis** y su hoja de fotogramas, amplié y desplacé la imagen y restablecí el ajuste al **100 %**. Después abrí Mapas, con **95 resultados**, consulté **Biblioteca Nacional IPN · Día**, amplié y ajusté su imagen, y cerré el visor para regresar al catálogo. |
 
-**Recorrido previsto:** mostraré la versión del menú, abriré Coleccionables, alternaré Peleadores y Mapas, buscaré un elemento y abriré su imagen. Utilizaré zoom, arrastre y ajuste; mostraré anterior/siguiente cuando el elemento tenga fotogramas individuales; cerraré el visor y regresaré al menú. Explicaré cómo evolucionó mi trabajo del PR #171 al #184 y reconoceré que el arte pertenece al proyecto original. Este guion no acredita resultados hasta que ejecute el recorrido.
+**Recorrido registrado:** entré desde el menú a Coleccionables y abrí la ficha de Alexis Syntaxis. Pulsé «Ver todos los fotogramas», exploré la hoja de sprites con ampliación y desplazamiento y regresé a la ficha. Cambié a Mapas, abrí Biblioteca Nacional IPN · Día y utilicé «Ampliar mapa» para consultar la imagen. El video muestra ampliación, ajuste y cierre de los visores y termina en el catálogo de Mapas.
 
-**Planned demonstration:** I will show the menu version, Collectibles, both sections, search, the image viewer, zoom, pan, fit and frame navigation when available. I will explain my contributions and credit the original artwork. The video link is included above. I still need to add the actual date, device, version, installation source and observed results in the remaining fields.
+**Alcance de la evidencia:** esta grabación corresponde a una versión anterior a la integración final del PR #184. Muestra **22 peleadores y 95 mapas**, mientras que el catálogo final documentado contiene **23 peleadores y 101 entradas de mapas**. No atribuyo el video a la revisión `6bae567` ni a su versión **1.0.0.24**. El campo de búsqueda es visible, pero no escribí una consulta en este recorrido. Tampoco se demuestra el límite de zoom de 12×, navegación anterior/siguiente por fotogramas individuales, cambio de idioma, ejecución en iOS o instalación de la app.
+
+**Recorded demonstration:** I used my **Xiaomi 22021211RG with Android 14 / API 34** in portrait orientation. The **1080 × 2400 px** recording lasts **19.03 s**. Its creation metadata is **November 6, 2026, 00:48:17 UTC**, equivalent to **November 5, 2026, 18:48:17 in Mexico City**; the file also identifies Android 14. I include it as historical evidence for this submission.
+
+The menu displays **PRE-ALPHA · v1.0.0.21**. I opened Collectibles, browsed the **22-fighter** catalog, selected **Alexis Syntaxis**, opened the sprite sheet, zoomed and panned, and restored the fit to **100%**. I then switched to Maps, which shows **95 results**, opened **Biblioteca Nacional IPN · Day**, zoomed and fitted its image, and closed the viewer to return to the map catalog.
+
+The clip does not show versionCode, a commit or the installation source. It predates the final PR #184 integration and does not verify the final **23-fighter / 101-map** catalog or version **1.0.0.24** at revision `6bae567`. The visible search field is not used, and this recording does not establish the 12× zoom limit, previous/next navigation through individual frames, language switching, iOS execution or app installation.
 
 ### Evidencia histórica del PR #184
 
@@ -210,6 +217,6 @@ Incluyo capturas completas del **5 de noviembre de 2026**. Proceden de los archi
 
 **P-03. Visor de imágenes.** Se observa la hoja de sprites y los controles del visor. La captura no demuestra por sí sola el límite máximo del zoom ni su comportamiento táctil. Original: `Screenshot_20261105_184954.png`.
 
-El [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) conserva el [video histórico de la galería](https://github.com/user-attachments/assets/09310923-58ac-4e26-aab9-d14e18ced7da) y las capturas. El [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) conserva los videos e imágenes de la primera galería. Estas evidencias complementan la nueva grabación, sin sustituir su identificación de versión.
+El [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) conserva el [video histórico de la galería](https://github.com/user-attachments/assets/09310923-58ac-4e26-aab9-d14e18ced7da) y las capturas. El [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) conserva los videos e imágenes de la primera galería. Estas evidencias y el video incluido documentan el trabajo histórico; el apartado anterior identifica la versión realmente visible en la grabación.
 
-**English evidence notes:** These full screenshots are from November 5, 2026. P-01 shows Collectibles in the menu and version 1.0.0.21. P-02 shows both catalog sections, search and 22 results from an earlier build. P-03 shows the sprite sheet and viewer controls, without independently demonstrating maximum zoom or touch behavior. The linked historical videos complement the final recording and retain their original version context.
+**English evidence notes:** These full screenshots are from November 5, 2026. P-01 shows Collectibles in the menu and version 1.0.0.21. P-02 shows both catalog sections, search and 22 results from an earlier build. P-03 shows the sprite sheet and viewer controls, without independently demonstrating maximum zoom or touch behavior. The linked historical videos and the submitted recording retain their original version context.
